@@ -1,21 +1,25 @@
-# Flutter, React & Next.js Developer (Full-Stack). Building production apps, UI kits & developer tools, available for freelance and contract work.
+# Abir — Flutter, React & Next.js Developer. Building production mobile apps, web platforms & UI systems, available for freelance and contract work.
 
-I build clean mobile and web products with full source code and production architecture.
+I help founders and product teams ship fast, reliable Android, iOS, and web applications with clean architecture and maintainable source code.
 
-I write at [abir.info/blog](https://www.abir.info/blog) and share free tools at [abir.info/tools](https://www.abir.info/tools).
+I share technical guides at [abir.info/blog](https://www.abir.info/blog) and free developer utilities at [abir.info/tools](https://www.abir.info/tools).
 
 ## About
 
-Full-stack mobile and web developer with 8+ years of experience shipping Flutter, React, Next.js, and WordPress products. I work with founders and teams globally on apps, UI systems, and custom integrations.
+I'm **Abir**, a full-stack mobile and web developer with 8+ years of experience building production apps across **Flutter**, **React**, **Next.js**, and **WordPress**. I work remotely with clients and startups worldwide, covering end-to-end UI engineering, backend APIs, payment integrations, and performance optimization.
 
-## Stack
+## Core Stack
 
-Flutter, Dart, React, Next.js, TypeScript, JavaScript, Node.js, PostgreSQL, Prisma, Tailwind CSS, REST APIs, Firebase, WordPress, Playwright, Vitest.
+- **Mobile:** Flutter, Dart, Firebase, REST & GraphQL APIs, App Store & Play Store deployment
+- **Web & Full-Stack:** React, Next.js, TypeScript, Node.js, PostgreSQL, Prisma, Tailwind CSS, WordPress
+- **Payments & Integrations:** Stripe, Polar, SSLCommerz, bKash, OAuth, Webhooks
+- **Testing & Quality:** Playwright, Vitest, CI/CD
 
-## Projects & Resources
+## Products, Tools & Work
 
-- [abir.info](https://www.abir.info) — Portfolio, source code, and product catalog
-- [Flutter UI Kits](https://www.abir.info/ui-kits) — Production-ready multi-screen Flutter UI templates
-- [Free Developer Tools](https://www.abir.info/tools) — JSON to Dart, Pubspec Checker, cURL to Dio, and more
-- [Source Club](https://www.abir.info/pro) — Full source code access for all channel builds
-- [Hire Me](https://www.abir.info/hire) — Available for mobile & web projects
+- [abir.info](https://www.abir.info) — Official portfolio, case studies, and full product catalog
+- [Projects & Source Code](https://www.abir.info/projects) — Real-world Flutter and web builds with video walkthroughs
+- [Flutter UI Kits](https://www.abir.info/ui-kits) — Production-ready multi-screen Flutter templates with full source code
+- [Free Developer Tools](https://www.abir.info/tools) — JSON to Dart, Pubspec Checker, cURL to Dio, BoxShadow & App Icon tools
+- [Source Club](https://www.abir.info/pro) — All-access membership for complete channel source repositories
+- [Hire Abir](https://www.abir.info/hire) — Book a mobile app, website, or custom MVP build
